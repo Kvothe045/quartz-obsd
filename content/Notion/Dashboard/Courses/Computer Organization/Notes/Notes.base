@@ -1,0 +1,25 @@
+# Notes
+
+filters:
+  and:
+    - note["base"] == link("Notes.base")
+properties:
+  file.name:
+    displayName: Name
+  Type:
+    displayName: Type
+  Reviewed:
+    displayName: Reviewed
+  Created:
+    displayName: Created
+  Materials:
+    displayName: Materials
+views:
+  - type: table
+    name: Table View
+    order:
+      - file.name
+      - Type
+      - Reviewed
+      - Created
+      - Materials

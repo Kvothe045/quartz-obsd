@@ -1,0 +1,22 @@
+# Quick access
+
+filters:
+  and:
+    - note["base"] == link("Quick access.base")
+properties:
+  file.name:
+    displayName: Name
+  Date:
+    displayName: Date
+  URL:
+    displayName: URL
+  Created:
+    displayName: Created
+views:
+  - type: table
+    name: Table View
+    order:
+      - file.name
+      - Date
+      - URL
+      - Created

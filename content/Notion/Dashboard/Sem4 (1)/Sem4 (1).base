@@ -1,0 +1,58 @@
+# Sem4 (1)
+
+filters:
+  and:
+    - note["base"] == link("Sem4 (1).base")
+properties:
+  file.name:
+    displayName: D
+  Week Lags:
+    displayName: Week Lags
+  Multi-select:
+    displayName: Multi-select
+  4:3-8(3.5):
+    displayName: 4:3-8(3.5)
+  S2:
+    displayName: S2
+  6-8(2):
+    displayName: 6-8(2)
+  Status:
+    displayName: Status
+  S3 (1):
+    displayName: S3 (1)
+  A:
+    displayName: A
+  Week Stats:
+    displayName: Week Stats
+  checkbox (1):
+    displayName: checkbox (1)
+  WEEK:
+    displayName: WEEK
+  checkbox:
+    displayName: checkbox
+  S3:
+    displayName: S3
+  Lagging:
+    displayName: Lagging
+  9:30-12(2.5):
+    displayName: 9:30-12(2.5)
+views:
+  - type: table
+    name: Table View
+    order:
+      - file.name
+      - Week Lags
+      - Multi-select
+      - 4:3-8(3.5)
+      - S2
+      - 6-8(2)
+      - Status
+      - S3 (1)
+      - A
+      - Week Stats
+      - checkbox (1)
+      - WEEK
+      - checkbox
+      - S3
+      - Lagging
+      - 9:30-12(2.5)

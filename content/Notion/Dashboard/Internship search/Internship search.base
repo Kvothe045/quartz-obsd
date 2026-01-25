@@ -1,0 +1,25 @@
+# Internship search
+
+filters:
+  and:
+    - note["base"] == link("Internship search.base")
+properties:
+  file.name:
+    displayName: Role
+  Company:
+    displayName: Company
+  Applied:
+    displayName: Applied
+  Resume:
+    displayName: Resume
+  Status:
+    displayName: Status
+views:
+  - type: table
+    name: Table View
+    order:
+      - file.name
+      - Company
+      - Applied
+      - Resume
+      - Status

@@ -1,0 +1,25 @@
+# Courses
+
+filters:
+  and:
+    - note["base"] == link("Courses.base")
+properties:
+  file.name:
+    displayName: Name
+  Course homepage:
+    displayName: Course homepage
+  Credit:
+    displayName: Credit
+  Code:
+    displayName: Code
+  Status:
+    displayName: Status
+views:
+  - type: table
+    name: Table View
+    order:
+      - file.name
+      - Course homepage
+      - Credit
+      - Code
+      - Status

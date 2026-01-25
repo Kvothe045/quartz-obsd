@@ -1,0 +1,19 @@
+# Resources
+
+filters:
+  and:
+    - note["base"] == link("Resources.base")
+properties:
+  file.name:
+    displayName: Name
+  Tags:
+    displayName: Tags
+  Created:
+    displayName: Created
+views:
+  - type: table
+    name: Table View
+    order:
+      - file.name
+      - Tags
+      - Created
